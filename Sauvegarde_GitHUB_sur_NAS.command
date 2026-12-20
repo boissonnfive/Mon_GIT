@@ -25,7 +25,6 @@ main()
 	cd $dossier
 	
 	# Si on ne peut pas monter les serveurs Samba, on quitte
-	#mount -t afp afp://bruno:secret@192.168.1.15/Bruno /Volumes/Bruno
 	if ! monteLeDossierDuNAS ${DOSSIER_NAS} ${DOSSIER_MONTAGE} ; then
 		echo "Impossible de monter le dossier //192.168.1.15/Bruno dans /Volumes/Bruno"
 		RET=1
